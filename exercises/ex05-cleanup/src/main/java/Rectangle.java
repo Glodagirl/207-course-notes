@@ -7,18 +7,29 @@ public class Rectangle {
         this.height=h;
     }
 
-    public double area(){
-        return width*height;
+    /**
+     * Calculates the area of the rectangle.
+     *
+     * @return the area of the rectangle
+     */
+    public double area() {
+        return width * height;
+    }
+    /**
+     * scales the rectangle
+     * @param factor the scale factor
+     */
+    public void scale(double factor){
+        width = width * factor;
+        height = height * factor;
     }
 
     /**
-     * scales the rectangle
-     * @param factor
+     * Checks wether this rectangle is larger than the other
+     *
+     * @param other the rectangle to compare with
+     * @return true if this rectangle has a greater area
      */
-    public void scale(double factor) {
-      width = width * factor;
-      height = height * factor;
-    }
 
     public boolean isLargerThan(Rectangle other){
         if(area() > other.area())
